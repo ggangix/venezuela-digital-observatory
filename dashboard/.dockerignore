@@ -1,0 +1,8 @@
+# 03-12-2026: nunca meter secretos ni respaldos en la imagen
+.git
+node_modules
+.next
+.env*.local
+*.antes-*
+*.bak-*
+npm-debug.log*

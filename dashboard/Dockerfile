@@ -1,4 +1,4 @@
-FROM node:20-alpine AS base
+FROM node:22-alpine AS base
 
 # Install dependencies only when needed
 FROM base AS deps
@@ -7,8 +7,7 @@ WORKDIR /app
 
 # Install dependencies based on the preferred package manager
 COPY package.json package-lock.json* ./
-RUN npm ci
-
+RUN npm ci && npm cache clean --force
 # Rebuild the source code only when needed
 FROM base AS builder
 WORKDIR /app
@@ -22,7 +21,9 @@ ENV NEXT_TELEMETRY_DISABLED=1
 ARG NEXT_PUBLIC_SITE_URL=https://venezueladigitalobservatory.com
 ENV NEXT_PUBLIC_SITE_URL=$NEXT_PUBLIC_SITE_URL
 
-RUN npm run build
+# MONGO_URI solo para que el build no aborte: no hay acceso a la base al compilar
+# (igual que antes); la real llega en runtime desde el compose. Sin contraseña.
+RUN MONGO_URI=mongodb://mongo:27017/ve_monitor npm run build
 
 # Production image, copy all the files and run next
 FROM base AS runner

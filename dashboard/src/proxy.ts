@@ -6,6 +6,8 @@ export default createMiddleware({
   defaultLocale,
   localeDetection: true,
   localePrefix: 'always',
+  // next-intl 4 guarda la cookie NEXT_LOCALE como cookie de sesión; se mantiene un año como en v3
+  localeCookie: { maxAge: 60 * 60 * 24 * 365 },
 });
 
 export const config = {
