@@ -1,4 +1,5 @@
 domain,registered_date,registered_year,expire,changed,registrar,org,city,country,nameservers
+concejomunicipalpaez.gob.ve,2026-12-02,2026,2036-12-02,2026-12-02,NIC-VE,Concejo Municipal De Paez,3301,VE,ns5.tepuycdn.net
 enafor.gob.ve,2026-11-05,2026,2036-11-05,2026-11-05,NIC-VE,Empresa Nacional Forestal   S A,1010,VE,"osmar.ns.cloudflare.com, tara.ns.cloudflare.com"
 contraloriamao.gob.ve,2026-11-05,2026,2036-11-05,2026-11-05,NIC-VE,Contraloria Municipal Municipio Heres,8001,VE,"dns1.cantv.net, dns2.cantv.net"
 shn.gob.ve,2026-10-14,2026,2036-10-14,2026-10-14,NIC-VE,Comandancia General De La Armada,1101,VE,"ns3.fastglobalserver.com, ns4.fastglobalserver.com"

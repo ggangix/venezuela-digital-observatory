@@ -2,13 +2,27 @@
   "_meta": {
     "description": "WHOIS data for Venezuelan government domains (.gob.ve)",
     "source": "whois.nic.ve",
-    "generated": "2026-11-24T07:45:31.646Z",
-    "total": 2562,
-    "recent_2025_2026": 47,
+    "generated": "2026-12-07T12:55:35.751Z",
+    "total": 2563,
+    "recent_2025_2026": 48,
     "privacy_note": "Personal names of registrants have been excluded",
     "license": "CC0 - Public Domain"
   },
   "domains": [
+    {
+      "domain": "concejomunicipalpaez.gob.ve",
+      "registrar": "NIC-VE",
+      "registered_date": "2026-12-02",
+      "registered_year": "2026",
+      "expire": "2036-12-02",
+      "changed": "2026-12-02",
+      "org": "Concejo Municipal De Paez",
+      "city": "3301",
+      "country": "VE",
+      "nameservers": [
+        "ns5.tepuycdn.net"
+      ]
+    },
     {
       "domain": "enafor.gob.ve",
       "registrar": "NIC-VE",
