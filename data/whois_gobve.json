@@ -2,9 +2,9 @@
   "_meta": {
     "description": "WHOIS data for Venezuelan government domains (.gob.ve)",
     "source": "whois.nic.ve",
-    "generated": "2026-12-07T12:55:35.751Z",
-    "total": 2563,
-    "recent_2025_2026": 48,
+    "generated": "2026-12-14T12:51:50.579Z",
+    "total": 2564,
+    "recent_2025_2026": 49,
     "privacy_note": "Personal names of registrants have been excluded",
     "license": "CC0 - Public Domain"
   },
@@ -96,6 +96,21 @@
       "nameservers": [
         "ns1.siteground.net",
         "ns2.siteground.net"
+      ]
+    },
+    {
+      "domain": "venezuelarenace.gob.ve",
+      "registrar": "NIC-VE",
+      "registered_date": "2026-09-29",
+      "registered_year": "2026",
+      "expire": "2036-09-29",
+      "changed": "2026-09-29",
+      "org": "Fundacion Venezuela Renace",
+      "city": "1010",
+      "country": "VE",
+      "nameservers": [
+        "ns1.venezuelarenace.gob.ve",
+        "ns2.venezuelarenace.gob.ve"
       ]
     },
     {
